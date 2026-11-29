@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Erik Thorell | Java Developer</title>
+    <title>Erik Thorell | Software Developer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,17 +14,21 @@
     <header class="hero">
 
         <div class="hero-left">
+
+            <span class="eyebrow">Software Developer</span>
+
             <h1>Erik Thorell</h1>
-            <p class="role">Java Developer</p>
 
             <p class="profile-text">
-                Java Developer focused on backend architecture, Spring Boot and
-                robust system flows. Driven by building useful applications with
-                secure APIs, databases and modern Java technologies.
+                Software development student with a focus on backend
+                and full-stack development. I enjoy building useful
+                applications, working with data and exploring how
+                modern technology can solve real-world problems.
             </p>
 
-            <p class="profile-text">
-                <strong>LIA Internship: November 9, 2026 – June 4, 2027</strong>
+            <p class="availability">
+                <span class="status-dot"></span>
+                Available for internship until June 4, 2027
             </p>
 
             <nav class="links">
@@ -32,30 +37,28 @@
                 </a>
 
                 <a href="https://github.com/eritho91"
-                   target="_blank"
-                   rel="noopener noreferrer">
+                   target="_blank" rel="noopener noreferrer">
                     GitHub
                 </a>
 
                 <a href="https://www.linkedin.com/in/erikgthorell/"
-                   target="_blank"
-                   rel="noopener noreferrer">
+                   target="_blank" rel="noopener noreferrer">
                     LinkedIn
                 </a>
 
-                <a href="https://eritho91.github.io/online-cv/Erik%20Thorell%20-%20CV.pdf"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    CV/RESUME PDF
+                <a href="./Erik%20Thorell%20-%20CV.pdf"
+                   target="_blank" rel="noopener noreferrer">
+                    Download CV
                 </a>
             </nav>
+
         </div>
 
         <div class="hero-right">
             <img
-                    src="https://i.ibb.co/rfNFdkwR/P1010322-kopia-2.jpg"
-                    alt="Erik Thorell"
-                    class="avatar"
+                src="https://i.ibb.co/rfNFdkwR/P1010322-kopia-2.jpg"
+                alt="Erik Thorell"
+                class="avatar"
             >
         </div>
 
@@ -64,123 +67,215 @@
     <section class="content">
 
         <aside class="tech">
+
             <h2>Tech Stack</h2>
 
-            <ul class="tech-list">
-                <li>Java</li>
-                <li>Spring Boot</li>
-                <li>Spring Security</li>
-                <li>REST APIs</li>
-                <li>JWT</li>
-                <li>JPA / Hibernate</li>
-                <li>PostgreSQL</li>
-                <li>MySQL</li>
-                <li>Docker</li>
-                <li>Maven</li>
-                <li>JUnit</li>
-                <li>Git & GitHub</li>
-                <li>Render</li>
-                <li>OpenAPI / Swagger</li>
-            </ul>
+            <div class="tech-group">
+                <h3>Languages</h3>
+                <ul class="tech-list">
+                    <li>Java</li>
+                    <li>Python</li>
+                    <li>TypeScript</li>
+                    <li>JavaScript</li>
+                    <li>SQL</li>
+                    <li>HTML & CSS</li>
+                </ul>
+            </div>
+
+            <div class="tech-group">
+                <h3>Backend</h3>
+                <ul class="tech-list">
+                    <li>Spring Boot</li>
+                    <li>Spring Security</li>
+                    <li>Jakarta EE</li>
+                    <li>Flask</li>
+                    <li>FastAPI</li>
+                    <li>REST APIs</li>
+                    <li>JPA / Hibernate</li>
+                    <li>JWT</li>
+                </ul>
+            </div>
+
+            <div class="tech-group">
+                <h3>Frontend</h3>
+                <ul class="tech-list">
+                    <li>React</li>
+                    <li>Vite</li>
+                    <li>Jinja2</li>
+                </ul>
+            </div>
+
+            <div class="tech-group">
+                <h3>Databases</h3>
+                <ul class="tech-list">
+                    <li>PostgreSQL</li>
+                    <li>MySQL</li>
+                    <li>H2</li>
+                </ul>
+            </div>
+
+            <div class="tech-group">
+                <h3>Architecture & Integration</h3>
+                <ul class="tech-list">
+                    <li>Microservices</li>
+                    <li>RabbitMQ</li>
+                    <li>Google Gemini API</li>
+                    <li>OpenAPI / Swagger</li>
+                </ul>
+            </div>
+
+            <div class="tech-group">
+                <h3>DevOps & Testing</h3>
+                <ul class="tech-list">
+                    <li>Git & GitHub</li>
+                    <li>GitHub Actions</li>
+                    <li>CI/CD</li>
+                    <li>Docker</li>
+                    <li>Maven</li>
+                    <li>JUnit</li>
+                    <li>Render</li>
+                </ul>
+            </div>
+
+            <div class="tech-group">
+                <h3>Methodologies</h3>
+                <ul class="tech-list">
+                    <li>Agile</li>
+                    <li>Scrum</li>
+                </ul>
+            </div>
+
         </aside>
 
         <section class="projects">
-            <h2>Projects</h2>
+
+            <h2>Selected Projects</h2>
 
             <article class="project-item">
-                <h3>Nexus: Employee Portal</h3>
+
+                <h3>EchoLens</h3>
+                <span class="project-category">AI & Data Analysis</span>
 
                 <p>
-                    A backend-focused REST API for an employee management system.
-                    Built with Spring Boot, JWT authentication, PostgreSQL and JPA.
-                    Includes role-based access control, employee management, shift
-                    scheduling, automated tests and OpenAPI documentation.
+                    A tool that uses AI to analyze customer feedback,
+                    identify recurring problems and suggest improvements.
+                    Users can enter feedback manually or upload CSV files.
                 </p>
 
-                <a href="https://gastric-valencia-klerk-4f003058.koyeb.app/swagger-ui/index.html"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View Swagger UI →
-                </a>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>Gemini AI</span>
+                </div>
 
-                <a href="https://github.com/eritho91/nexus-backend"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View GitHub →
-                </a>
+                <div class="project-links">
+                    <a href="https://echolens-0gin.onrender.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        Live demo ↗
+                    </a>
+
+                    <a href="https://github.com/eritho91/echolens"
+                       target="_blank" rel="noopener noreferrer">
+                        Source code ↗
+                    </a>
+                </div>
+
             </article>
 
             <article class="project-item">
-    <h3>EchoLens: AI-Powered Feedback Analysis</h3>
 
-    <p>
-        An AI-powered web application for analyzing customer feedback.
-        Built with Python, Flask and Google Gemini API.
-        Supports text and CSV input, identifies recurring themes
-        and generates actionable insights.
-    </p>
-
-    <a href="https://echolens-0gin.onrender.com/"
-       target="_blank"
-       rel="noopener noreferrer">
-        View app →
-    </a>
-
-    <a href="https://github.com/eritho91/echolens"
-       target="_blank"
-       rel="noopener noreferrer">
-        View GitHub →
-    </a>
-</article>
-
-            <article class="project-item">
-                <h3>Spark: Activity and Time Tracking</h3>
+                <h3>Nexus</h3>
+                <span class="project-category">Employee Management</span>
 
                 <p>
-                    A backend REST API for managing activities and tracking focused
-                    work sessions. Built with Spring Boot, JWT authentication, JPA
-                    and PostgreSQL, with a structured architecture designed around
-                    secure user-specific data and maintainable backend development.
+                    A backend system for managing employees,
+                    work schedules and user permissions.
                 </p>
 
-                <a href="https://spark-beta.onrender.com/swagger-ui/index.html#"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View Swagger UI →
-                </a>
+                <div class="tags">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>PostgreSQL</span>
+                    <span>JWT</span>
+                </div>
 
-                <a href="https://github.com/eritho91/spark-beta"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View GitHub →
-                </a>
+                <div class="project-links">
+                    <a href="https://gastric-valencia-klerk-4f003058.koyeb.app/swagger-ui/index.html"
+                       target="_blank" rel="noopener noreferrer">
+                        API demo ↗
+                    </a>
+
+                    <a href="https://github.com/eritho91/nexus-backend"
+                       target="_blank" rel="noopener noreferrer">
+                        Source code ↗
+                    </a>
+                </div>
+
             </article>
 
             <article class="project-item">
-                <h3>Rye: Cognitive Load Analyzer</h3>
+
+                <h3>Spark</h3>
+                <span class="project-category">Productivity & Time Tracking</span>
 
                 <p>
-                    An experimental tool for analyzing the cognitive load of web
-                    pages. It evaluates visual elements and interaction choices to
-                    estimate the structural complexity of a website.
+                    A backend application for organizing activities
+                    and tracking time spent on focused work.
                 </p>
 
-                <a href="https://rye-beta-v1.onrender.com/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View app →
-                </a>
+                <div class="tags">
+                    <span>Java</span>
+                    <span>Spring Boot</span>
+                    <span>PostgreSQL</span>
+                    <span>JWT</span>
+                </div>
 
-                <a href="https://github.com/eritho91/rye-beta-v1"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    View GitHub →
-                </a>
+                <div class="project-links">
+                    <a href="https://spark-beta.onrender.com/swagger-ui/index.html#"
+                       target="_blank" rel="noopener noreferrer">
+                        API demo ↗
+                    </a>
+
+                    <a href="https://github.com/eritho91/spark-beta"
+                       target="_blank" rel="noopener noreferrer">
+                        Source code ↗
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="project-item">
+
+                <h3>Rye</h3>
+                <span class="project-category">Web Analysis</span>
+
+                <p>
+                    An experimental tool that evaluates how complex
+                    a website is and how much mental effort it may
+                    require from its users.
+                </p>
+
+                <div class="project-links">
+                    <a href="https://rye-beta-v1.onrender.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        Live demo ↗
+                    </a>
+
+                    <a href="https://github.com/eritho91/rye-beta-v1"
+                       target="_blank" rel="noopener noreferrer">
+                        Source code ↗
+                    </a>
+                </div>
+
             </article>
 
         </section>
 
     </section>
+
+    <footer>
+        Erik Thorell · Software Developer · Stockholm, Sweden
+    </footer>
 
 </main>
 
